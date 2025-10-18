@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://ne-so.su
+
+# Sitemaps
+Sitemap: https://ne-so.su/sitemap.xml
